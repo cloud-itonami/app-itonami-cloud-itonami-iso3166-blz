@@ -1,0 +1,28 @@
+{
+  "schema": "itonami-repo-ontology-classification.v1",
+  "repo": "cloud-itonami/app-itonami-cloud-itonami-iso3166-blz",
+  "category": "taxonomy",
+  "status": "confirmed",
+  "operation": "rebuild",
+  "reason": "codebook-resolved",
+  "deterministic": true,
+  "codebookSha256": "b270c676f51c1e1408bb288140b0bbf96ad491cd6d5b5b9222b4a7a401155b62",
+  "codebookNodes": [
+    {
+      "nodeId": "bunrui-iso3166:blz",
+      "matchKind": "exact"
+    }
+  ],
+  "itonamiClassRefs": [
+    "cloud-itonami/itonami:ontology/oac-keisan-shushu.kotoba#BunruiTaikeiScheme",
+    "cloud-itonami/itonami:ontology/oac-keisan-shushu.kotoba#BunruiTaikeiNode"
+  ],
+  "canonicalClassRef": "cloud-itonami/itonami:ontology/oac-keisan-shushu.kotoba#BunruiTaikeiNode",
+  "governanceCore": {
+    "repo": "com-junkawasaki/west-manifest",
+    "commit": "c57794484135c27a20ffe86fbc5ac04f6fcab69f",
+    "interface": "gov/DomainGovernedArtifact"
+  },
+  "recordSha256": "0145e779a501b5e39dbc4e0c4ed45083b9d9a2ce8d6f375f92b95b5f47d1f953",
+  "authority": "assessment-only"
+}
